@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Form</title>
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/128/9588/9588518.png"
+    />
+  </head>
+  <body style="background-color: black; color: white">
+    <h1>Course Reg. Form</h1>
+    <form action="/Form-Day5/response.html">
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="fname">First Name</label></td>
+            <td>
+              <input
+                type="text"
+                placeholder="Ex: Vishnu"
+                name="fname"
+                minlength="2"
+                maxlength="10"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="sname">Second Name</label></td>
+            <td><input type="text" placeholder="Ex: D" name="sname" /></td>
+          </tr>
+          <tr>
+            <td><label for="mobile">Mobile number</label></td>
+            <td>
+              <input type="tel" placeholder="Ex: +91 1234575889" required />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">Email</label></td>
+            <td>
+              <input type="email" name="Email" placeholder="abc@gmail.com" />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pass">Password</label></td>
+            <td><input type="password" name="Password" required /></td>
+          </tr>
+          <tr>
+            <td><label for="cpassword">Confirm Password</label></td>
+            <td><input type="password" /></td>
+          </tr>
+          <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input type="date" name="dateofbirth" /></td>
+          </tr>
+          <tr>
+            <td><label for="gender">Gender</label></td>
+            <td>
+              <input type="radio" name="gender" />Male
+              <input type="radio" name="gender" />Female
+              <input type="radio" name="gender" />Custom
+            </td>
+          </tr>
+          <tr>
+            <td><label for="county">Select Country</label></td>
+            <td>
+              <select name="county">
+                <option value="Select country">Select Country</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="UK">Uk</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pic">Upload Profile</label></td>
+            <td><input type="file" name="File" /><br /></td>
+          </tr>
+        </table>
+        <input type="reset" />
+      </fieldset>
+      <fieldset>
+        <legend>Course Details</legend>
+        <label for="course">Select Course</label><br />
+        <select name="course">
+          <option value="Python Full Stack">Python Full Stack</option>
+          <option value="Java Full Stack">Java Full Stack</option>
+          <option value="pythonds">Python for data science</option>
+          <option value="aiml">AIML</option></select
+        ><br />
+        <label for="mode">Delivery Mode</label>
+        <input type="radio" name="mode" />Online
+        <input type="radio" name="mode" />Offline
+        <br />
+        <label for="comment">Comments</label><br />
+        <textarea name="comment" rows="5" cols="50"></textarea><br />
+        <input type="submit" name="submit" />
+      </fieldset>
+    </form>
+  </body>
+</html>
